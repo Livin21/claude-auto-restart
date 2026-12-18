@@ -21,7 +21,7 @@ How it was built and tested, with diagrams, is in [My Claude Code sessions now r
 - **macOS.** The watcher runs under launchd on the Python at `/usr/bin/python3`. It uses only the standard library.
 - **Claude Code**, signed in with a Claude account. Tested on version 2.1.352.
 - **[Herdr](https://herdr.dev)** and its `hc` command. The watcher finds a session's tab, reads its screen and types into it through `hc`. A session outside a Herdr tab is left alone.
-- **[PitStop](https://github.com/Livin21/pitstop)** and its `pitstop` command, for the account switch at a usage limit. Without it nothing is switched. A stopped session waits for its limit to reset, and the watcher then tells it to continue.
+- **[PitStop](https://github.com/Livin21/pitstop)** 0.7.0 or later, for the account switch at a usage limit. The watcher calls its [`pitstop` command](https://github.com/Livin21/pitstop#command-line). Without PitStop nothing is switched. A stopped session waits for its limit to reset, and the watcher then tells it to continue.
 
 ## Install
 
